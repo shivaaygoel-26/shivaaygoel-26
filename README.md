@@ -131,9 +131,9 @@ I enjoy solving programming problems, understanding the logic behind algorithms,
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivaaygoel-26&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=shivaaygoel-26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaaygoel-26&layout=compact&hide_border=true&theme=tokyonight" width="42%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaaygoel-26&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
 
 </div>
 
@@ -141,31 +141,30 @@ I enjoy solving programming problems, understanding the logic behind algorithms,
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivaaygoel-26&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://streak-stats.demolab.com?user=shivaaygoel-26&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shivaaygoel-26&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-trophy.vercel.app/?username=shivaaygoel-26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="90%" />
 
 </div>
 
 ---
 
-## 🏅 GitHub Trophies
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shivaaygoel-26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivaaygoel-26&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 
 </div>
 
----
 
 ## 📈 Contribution Graph
 
