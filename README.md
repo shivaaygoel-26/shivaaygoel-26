@@ -131,9 +131,17 @@ I enjoy solving programming problems, understanding the logic behind algorithms,
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shivaaygoel-26&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=shivaaygoel-26&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" width="49%" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaaygoel-26&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivaaygoel-26&layout=compact&hide_border=true&theme=tokyonight" width="42%" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivaaygoel-26&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
